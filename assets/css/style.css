@@ -1,0 +1,162 @@
+@font-face {
+  font-family: "commissioner";
+  src: url("../font/Commissioner-Regular.ttf");
+}
+
+/* reset */
+* {
+  margin: 0;
+  padding: 0%;
+  box-sizing: 0;
+  --primary: #157a74;
+  --secondary: #3cb4ac;
+  font-family: "commissionnair", sans-serif;
+}
+body{
+    background: #FAFAFA;
+}
+
+img,
+input {
+  vertical-align: bottom;
+  width: 100%;
+}
+ul {
+    list-style-type: none;
+}
+h1{
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 900;
+    width: 50%;
+    margin-bottom: 1rem;
+}
+
+.select_btn {
+  color: white;
+  font-weight: 600;
+  background-color: var(--primary);
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  border: none;
+}
+.select_btn:hover {
+  background-color: var(--secondary);
+}
+
+header {
+  position: relative;
+}
+header > div {
+  width: 100%;
+  position: absolute;
+  top: 0;
+}
+header > nav {
+  position: relative;
+  z-index: 1;
+  /*display: flex;
+  justify-content: center; */
+}
+
+header ul {
+  /*display: flex;*/
+  display: none;
+  color: white;
+  font-weight: 600;
+  li {
+    padding: 0.5rem;
+  }
+}
+
+#logo,
+#burger,
+header ul {
+  position: absolute;
+  z-index: 1;
+  padding: 1rem;
+  top: 0;
+}
+
+
+#logo {
+  left: 0;
+}
+#burger,
+header,
+ul {
+  right: 0;
+}
+
+
+/* MAIN */
+#intro p{
+    text-align: center;
+    color:#7a7a7aff;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+section:first-child {
+  position: relative;
+  z-index: 1;
+  top: 17rem;
+  margin-bottom: 17rem;
+}
+
+#circle-logo {
+  display: inline-block;
+}
+
+ul {
+  list-style: none;
+}
+
+section {
+  width: 90%;
+  display: flex;
+  border: 0.01rem rgb(143, 143, 143) solid;
+  border-radius: 1rem;
+  background-color: #fff;
+  margin: auto;
+  flex-direction: column;
+  align-items: center;
+}
+#circle-logo img{
+    position: relative;
+    top: -1.8rem;
+}
+
+.bookmark span:first-child {
+  display: none;
+}
+.bookmark {
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 3rem;
+  border: none;
+}
+
+.btn-intro{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 2rem;
+}
+
+@media screen and (min-width: 576px) {
+     #burger {
+        display: none;
+    }
+
+    .bookmark span:first-child {
+        display: inline;
+    }
+
+    .bookmark span:last-child {
+        display: none;
+    }
+
+    header ul {
+        display: flex;
+    }
+}
